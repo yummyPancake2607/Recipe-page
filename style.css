@@ -1,0 +1,137 @@
+:root {
+    --bg: #f3e5d8;           /* Page background */
+    --card-bg: #ffffff;     /* Card background */
+    --accent: #854632;      /* Brown heading color */
+    --soft-accent: #fff5fa; /* Pink preparation box */
+    --text: #5f564d;        /* Normal paragraph text */
+    --heading: #302d2c;     /* Main heading text */
+    --border: #e4ded8;      /* Divider lines */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 40px 16px;
+}
+
+.container{
+    max-width: 720px;
+    margin: auto;
+}
+
+.card{
+    background-color: var(--card-bg);
+    border-radius: 18px;
+    padding: 32px;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 28px;
+}
+
+h1 {
+    font-family: 'Young Serif', serif;
+    font-size: 36px;
+    color: var(--heading);
+    margin-bottom: 16px;
+}
+
+p{
+    margin-bottom: 24px;
+}
+
+.prep{
+    background-color: var(--soft-accent);
+    padding: 20px 24px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+}
+
+.prep h3{
+    color: #7b284f;
+    margin-bottom: 12px;
+}
+
+.prep ul{
+    padding-left:20px;
+
+}
+
+.prep li{
+    margin-bottom: 8px;
+}
+
+h2{
+    font-family: 'Young Serif', serif;
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+
+ul{
+    padding-left: 20px;
+    margin-bottom: 24px;
+}
+
+ul li{
+    margin-bottom: 8px;
+
+}
+
+ol {
+    padding-left: 20px;
+    margin-bottom: 24px;
+}
+
+ol li{
+    margin-bottom: 16px;
+}
+
+ol li strong{
+    color: var(--accent);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 28px 0;
+}
+
+.nutrition{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutrition tr{
+    border-bottom: 1px solid var(--border);
+
+}
+
+.nutrition td{
+    padding: 12px 0;
+}
+
+.nutrition td:last-child{
+    text-align: right;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+@media (max-width: 600px){
+    h1{
+        font-size: 28px;
+    }
+
+    .card{
+        padding: 24px;
+    }
+}
